@@ -1,0 +1,3 @@
+"""
+Tipos enumerados para configuraciones.
+"""

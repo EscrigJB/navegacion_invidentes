@@ -1,0 +1,3 @@
+"""
+Entidades principales del sistema.
+"""

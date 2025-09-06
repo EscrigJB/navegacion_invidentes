@@ -1,0 +1,3 @@
+"""
+Gestión de paquetes modulares.
+"""
