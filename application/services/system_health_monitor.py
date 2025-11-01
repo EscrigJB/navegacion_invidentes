@@ -5,8 +5,8 @@ Verifica el estado de sensores y módulos.
 
 from dataclasses import dataclass
 from typing import List
-from ...infrastructure.diagnostic.diagnostic_module import DiagnosticModule
-from ...ports.event_publisher import EventPublisher
+from ports.diagnostic_module import DiagnosticModule
+from ports.event_publisher import EventPublisher
 
 @dataclass
 class SystemHealthMonitor:

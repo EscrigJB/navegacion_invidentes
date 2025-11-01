@@ -4,9 +4,9 @@ Monitor de signos vitales para integración con dispositivos de salud.
 
 from dataclasses import dataclass
 from datetime import datetime
-from ...domain.entity.user_profile import UserProfile
-from ...events.health_alert_event import HealthAlertEvent
-from ...ports.event_publisher import EventPublisher
+from domain.entity.user_profile import UserProfile
+from events.health_alert_event import HealthAlertEvent
+from ports.event_publisher import EventPublisher
 
 @dataclass(frozen=True)
 class HealthAlertEvent:

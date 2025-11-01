@@ -4,8 +4,8 @@ Ideal para entornos sin GPS o mapas.
 """
 
 from dataclasses import dataclass
-from ...domain.entity.location import Location
-from ...ports.event_publisher import EventPublisher
+from domain.entity.location import Location
+from ports.event_publisher import EventPublisher
 
 @dataclass
 class RouteLearningService:

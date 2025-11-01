@@ -1,7 +1,7 @@
 """
 Adaptador para cinturón háptico direccional.
 """
-from ..ports.user_output_port import UserOutputPort
+from ports.user_output_port import UserOutputPort
 
 class HapticBeltAdapter(UserOutputPort):
     """

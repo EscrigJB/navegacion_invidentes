@@ -2,8 +2,8 @@
 Gestor central de módulos opcionales.
 """
 from typing import List
-from ...domain.enums.module_type import ModuleType
-from ..diagnostic.diagnostic_module import DiagnosticModule
+from domain.enums.module_type import ModuleType
+from ports.diagnostic_module import DiagnosticModule
 
 class ModuleManagerService:
     """

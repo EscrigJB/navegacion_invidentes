@@ -4,8 +4,8 @@ Es una entidad inmutable que contiene información sobre tipo, distancia y direc
 """
 
 from dataclasses import dataclass
-from ..valueobject.distance import Distance
-from ..valueobject.direction import Direction
+from domain.valueobject.distance import Distance
+from domain.valueobject.direction import Direction
 
 
 @dataclass(frozen=True)

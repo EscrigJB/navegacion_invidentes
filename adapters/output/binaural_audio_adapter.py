@@ -1,7 +1,7 @@
 """
 Adaptador para audio binaural (3D).
 """
-from ..ports.user_output_port import UserOutputPort
+from ports.user_output_port import UserOutputPort
 from typing import Dict, Any
 
 class BinauralAudioAdapter(UserOutputPort):

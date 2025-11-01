@@ -2,8 +2,8 @@
 Almacén de eventos en memoria (Event Sourcing).
 """
 from typing import List, Type, Any
-from ..ports.event_publisher import EventPublisher
-from ...events.domain_event import DomainEvent
+from ports.event_publisher import EventPublisher
+from events.domain_event import DomainEvent
 
 class InMemoryEventStore:
     """

@@ -5,7 +5,7 @@ Detecta y carga dinámicamente paquetes funcionales.
 
 from dataclasses import dataclass
 from typing import List
-from ...domain.enums.module_type import ModuleType
+from domain.enums.module_type import ModuleType
 
 @dataclass
 class ModuleManagerService:

@@ -1,7 +1,7 @@
 """
 Adaptador para líneas braille dinámicas.
 """
-from ..ports.braille_output_port import BrailleOutputPort
+from ports.braille_output_port import BrailleOutputPort
 from typing import Dict, Any
 
 class BrailleLineAdapter(BrailleOutputPort):

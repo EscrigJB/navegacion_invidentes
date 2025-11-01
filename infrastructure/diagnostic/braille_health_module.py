@@ -1,7 +1,7 @@
 """
 Módulo de diagnóstico para PACK-BRAILLE.
 """
-from ..ports.diagnostic_module import DiagnosticModule
+from ports.diagnostic_module import DiagnosticModule
 
 class BrailleHealthModule(DiagnosticModule):
     """

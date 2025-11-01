@@ -3,7 +3,7 @@ Evento emitido cuando se detecta un obstáculo en el entorno.
 """
 from dataclasses import dataclass
 from datetime import datetime
-from ..domain.entity.obstacle import Obstacle
+from domain.entity.obstacle import Obstacle
 
 @dataclass(frozen=True)
 class ObstacleDetectedEvent:

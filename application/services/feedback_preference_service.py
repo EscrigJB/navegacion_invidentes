@@ -3,7 +3,7 @@ Servicio que gestiona las preferencias de retroalimentación del usuario.
 """
 
 from dataclasses import dataclass
-from ...domain.entity.user_profile import UserProfile
+from domain.entity.user_profile import UserProfile
 
 @dataclass
 class FeedbackPreferenceService:
@@ -27,7 +27,7 @@ class FeedbackPreferenceService:
 
     def update_feedback_style(self, new_style: str) -> None:
         """Actualiza el estilo de retroalimentación."""
-        from ...domain.enums.feedback_style import FeedbackStyle
+        from domain.enums.feedback_style import FeedbackStyle
         try:
             style = FeedbackStyle.from_string(new_style)
             old_style = self.profile.feedback_style

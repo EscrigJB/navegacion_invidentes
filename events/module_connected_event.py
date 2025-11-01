@@ -3,7 +3,7 @@ Evento emitido cuando se conecta un módulo opcional.
 """
 from dataclasses import dataclass
 from datetime import datetime
-from ..domain.enums.module_type import ModuleType
+from domain.enums.module_type import ModuleType
 
 @dataclass(frozen=True)
 class ModuleConnectedEvent:

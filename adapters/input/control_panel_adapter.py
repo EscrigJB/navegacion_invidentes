@@ -1,7 +1,7 @@
 """
 Adaptador para panel de control físico con botones y ruletas.
 """
-from ..ports.control_input_port import ControlInputPort
+from ports.control_input_port import ControlInputPort
 from typing import Optional
 
 class ControlPanelAdapter(ControlInputPort):

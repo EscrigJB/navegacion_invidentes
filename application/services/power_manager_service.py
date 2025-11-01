@@ -3,8 +3,8 @@ Servicio que gestiona el consumo de energía del dispositivo.
 """
 
 from dataclasses import dataclass
-from ...ports.event_publisher import EventPublisher
-from ...domain.enums.power_mode import PowerMode
+from ports.event_publisher import EventPublisher
+from domain.enums.power_mode import PowerMode
 
 @dataclass
 class PowerManagerService:

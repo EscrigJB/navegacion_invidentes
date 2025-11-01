@@ -5,9 +5,9 @@ Almacena configuraciones de retroalimentación, sensores y módulos activos.
 
 from dataclasses import dataclass
 from typing import List
-from ..enums.feedback_style import FeedbackStyle
-from ..enums.power_mode import PowerMode
-from ..enums.module_type import ModuleType
+from domain.enums.feedback_style import FeedbackStyle
+from domain.enums.power_mode import PowerMode
+from domain.enums.module_type import ModuleType
 
 
 @dataclass

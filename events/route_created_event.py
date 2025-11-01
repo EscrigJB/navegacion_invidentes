@@ -3,7 +3,7 @@ Evento emitido cuando se crea una nueva ruta de navegación.
 """
 from dataclasses import dataclass
 from datetime import datetime
-from ..domain.entity.route import Route
+from domain.entity.route import Route
 
 @dataclass(frozen=True)
 class RouteCreatedEvent:

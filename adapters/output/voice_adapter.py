@@ -1,7 +1,7 @@
 """
 Adaptador para síntesis de voz (TTS).
 """
-from ..ports.user_output_port import UserOutputPort
+from ports.user_output_port import UserOutputPort
 
 class VoiceAdapter(UserOutputPort):
     """

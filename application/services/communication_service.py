@@ -3,7 +3,7 @@ Servicio para gestionar comunicaciones con el smartphone.
 """
 
 from dataclasses import dataclass
-from ...adapters.external.smartphone_communication_adapter import SmartphoneCommunicationAdapter
+from adapters.external.smartphone_communication_adapter import SmartphoneCommunicationAdapter
 
 @dataclass
 class CommunicationService:

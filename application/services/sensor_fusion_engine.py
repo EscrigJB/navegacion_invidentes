@@ -4,9 +4,9 @@ Combina datos de múltiples fuentes para una navegación precisa.
 """
 
 from dataclasses import dataclass
-from ...adapters.input.navilens_adapter import NavilensAdapter
-from ...adapters.input.beacon_adapter import BeaconAdapter
-from ...adapters.external.traffic_system_gateway import TrafficSystemGateway
+from adapters.input.navilens_adapter import NavilensAdapter
+from adapters.input.beacon_adapter import BeaconAdapter
+from adapters.external.traffic_system_gateway import TrafficSystemGateway
 
 @dataclass
 class SensorFusionEngine:

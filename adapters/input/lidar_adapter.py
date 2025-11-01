@@ -1,7 +1,7 @@
 """
 Adaptador para sensores LiDAR (Light Detection and Ranging).
 """
-from ..ports.sensor_input_port import SensorInputPort
+from ports.sensor_input_port import SensorInputPort
 from typing import Dict, Any
 
 class LidarAdapter(SensorInputPort):

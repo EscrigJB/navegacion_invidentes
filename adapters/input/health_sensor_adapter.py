@@ -1,7 +1,7 @@
 """
 Adaptador para dispositivos de salud (pulseras, anillos).
 """
-from ..ports.sensor_input_port import SensorInputPort
+from ports.sensor_input_port import SensorInputPort
 from typing import Dict, Any
 
 class HealthSensorAdapter(SensorInputPort):

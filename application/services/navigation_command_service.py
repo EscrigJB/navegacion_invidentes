@@ -4,9 +4,9 @@ Implementa la lógica de CQRS (Command).
 """
 
 from dataclasses import dataclass
-from ..commands.start_navigation_command import StartNavigationCommand
-from ...events.route_created_event import RouteCreatedEvent
-from ...ports.event_publisher import EventPublisher
+from application.commands.start_navigation_command import StartNavigationCommand
+from events.route_created_event import RouteCreatedEvent
+from ports.event_publisher import EventPublisher
 
 @dataclass
 class NavigationCommandService:

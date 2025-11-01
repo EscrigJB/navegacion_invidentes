@@ -2,7 +2,7 @@
 Puerto para la publicación de eventos.
 """
 from abc import ABC, abstractmethod
-from .domain_event import DomainEvent
+from ports.domain_event import DomainEvent
 
 class EventPublisher(ABC):
     """

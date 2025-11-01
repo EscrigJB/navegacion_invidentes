@@ -1,7 +1,7 @@
 """
 Módulo de diagnóstico para PACK-ADVANCED.
 """
-from ..ports.diagnostic_module import DiagnosticModule
+from ports.diagnostic_module import DiagnosticModule
 
 class AdvancedHealthModule(DiagnosticModule):
     """

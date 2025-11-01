@@ -4,8 +4,8 @@ Implementa la lógica de CQRS (Query).
 """
 
 from dataclasses import dataclass
-from ..queries.get_current_route_query import GetCurrentRouteQuery
-from ...domain.entity.route import Route
+from application.queries.get_current_route_query import GetCurrentRouteQuery
+from domain.entity.route import Route
 
 @dataclass
 class NavigationQueryService:
@@ -24,8 +24,8 @@ class NavigationQueryService:
         Returns:
             Route: Ruta actual (simulada).
         """
-        from ...domain.entity.location import Location
-        from ...domain.valueobject.distance import Distance
+        from domain.entity.location import Location
+        from domain.valueobject.distance import Distance
 
         # Simulación de ruta
         route = Route(

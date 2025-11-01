@@ -3,7 +3,7 @@ Ejemplo básico: encendido del sistema y navegación simple.
 """
 # Importamos main del sistema
 try:
-    import __main__
+    from main import main
     print(" Importación exitosa de main")
 except ImportError as e:
     print(f" Error al importar: {e}")
